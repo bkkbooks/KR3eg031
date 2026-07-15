@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR3eg031/v1
 canonical_location: https://kanripo.org/bkk/KR3eg031/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 疫疹一得
   identifiers:
@@ -17,13 +17,13 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 0, filename: KR3eg031_000.yaml, hash: 'sha256:20797fc1f06c29f434030b001347f968433c89c46e7b3ad6bfecc1c05466d46b'}
-  - {seq: 1, filename: KR3eg031_001.yaml, hash: 'sha256:5fdb56b29af70e4dc580672de33f27aa7dbd0f3993a69622d6f597534e48a331'}
-  - {seq: 3, filename: KR3eg031_003.yaml, hash: 'sha256:b49b75aed66348485e60a25abfacca0fad2e7eb5095981a3e2a00e87617a4417'}
+  - {seq: 0, filename: KR3eg031_000.yaml, hash: 'sha256:00a9a4be351bb3dbef8d65af332a7161ba1333af4f11e19a3b86987ecd47a0c1'}
+  - {seq: 1, filename: KR3eg031_001.yaml, hash: 'sha256:25cc32994d463f4e374551b31e52d4ce9ecf65bf026960bf9ea1f272546e20bd'}
+  - {seq: 3, filename: KR3eg031_003.yaml, hash: 'sha256:04419f33a663fa85ff6648ea42b520170c28843a19e4782a2a20162c8888aaef'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3eg031_000.markers.yaml, hash: 'sha256:1c512f9d5a162553d6665046615cd9662891160d2e7c6e74ad038167a0f06d7c'}
-  - {seq: 1, role: markers, filename: assets/KR3eg031_001.markers.yaml, hash: 'sha256:d963410a9885781d03f07aeb4eaaafc6172586e09049e6f46a91bc4a84723c70'}
-  - {seq: 3, role: markers, filename: assets/KR3eg031_003.markers.yaml, hash: 'sha256:f6396d3cc8aa05a0e11ca9dda34b8727ea731695a4f799e00ed547e54de57397'}
+  - {seq: 0, role: markers, filename: assets/KR3eg031_000.markers.yaml, hash: 'sha256:01be926f15aff0a668c81212ea8c4308449a9df6c2bc6e0a4a234a5407d1bfe3'}
+  - {seq: 1, role: markers, filename: assets/KR3eg031_001.markers.yaml, hash: 'sha256:2023deb0a1ae4cdd04ef5e767a2dc93934b2b0e327bb9e6e5612f76ed3b26738'}
+  - {seq: 3, role: markers, filename: assets/KR3eg031_003.markers.yaml, hash: 'sha256:da5fc94b835cd58efce294a6f20b01c37a9439c64a34e6b0843f108e834cf7f6'}
 table_of_contents:
 - ref:
     seq: 0
@@ -1235,4 +1235,7 @@ table_of_contents:
   label: 附一半身不遂治驗
   type: section
   level: 3
-hash: sha256:e984f7560be9ab3bbae31e02789a4f0d3bef9afb09931e943389d039175713c8
+hash: sha256:dfee555f7cf2c90c22fc7ddd1d1499d9f9ed0d669057b1514f018c157f387079
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
