@@ -22,8 +22,8 @@ assets:
   - {seq: 3, filename: KR3eg031_003.yaml, hash: 'sha256:04419f33a663fa85ff6648ea42b520170c28843a19e4782a2a20162c8888aaef'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR3eg031_000.markers.yaml, hash: 'sha256:01be926f15aff0a668c81212ea8c4308449a9df6c2bc6e0a4a234a5407d1bfe3'}
-  - {seq: 1, role: markers, filename: assets/KR3eg031_001.markers.yaml, hash: 'sha256:2023deb0a1ae4cdd04ef5e767a2dc93934b2b0e327bb9e6e5612f76ed3b26738'}
-  - {seq: 3, role: markers, filename: assets/KR3eg031_003.markers.yaml, hash: 'sha256:da5fc94b835cd58efce294a6f20b01c37a9439c64a34e6b0843f108e834cf7f6'}
+  - {seq: 1, role: markers, filename: assets/KR3eg031_001.markers.yaml, hash: 'sha256:588689a62e7092fdd8bc33da134a79c1ae4ddd3c93cfd9dee9c079e0dec3a154'}
+  - {seq: 3, role: markers, filename: assets/KR3eg031_003.markers.yaml, hash: 'sha256:8f9fc26de0f03d1446e1d75bb50a3969ca36b3d16c0a0a9a6f08ff8ddf02915f'}
 table_of_contents:
 - ref:
     seq: 0
@@ -1235,7 +1235,7 @@ table_of_contents:
   label: 附一半身不遂治驗
   type: section
   level: 3
-hash: sha256:dfee555f7cf2c90c22fc7ddd1d1499d9f9ed0d669057b1514f018c157f387079
+hash: sha256:6b7306203f08d9c9c6d169313795697856f1ba594a80aaf15d21c3f9c3fb98a3
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
