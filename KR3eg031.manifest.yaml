@@ -17,11 +17,11 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 0, filename: KR3eg031_000.yaml, hash: 'sha256:00a9a4be351bb3dbef8d65af332a7161ba1333af4f11e19a3b86987ecd47a0c1'}
+  - {seq: 0, filename: KR3eg031_000.yaml, hash: 'sha256:0825b6fb82fa3dc1d76ff48294e01d1b348837d99868316597ecc98036d04ae0'}
   - {seq: 1, filename: KR3eg031_001.yaml, hash: 'sha256:25cc32994d463f4e374551b31e52d4ce9ecf65bf026960bf9ea1f272546e20bd'}
   - {seq: 3, filename: KR3eg031_003.yaml, hash: 'sha256:04419f33a663fa85ff6648ea42b520170c28843a19e4782a2a20162c8888aaef'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3eg031_000.markers.yaml, hash: 'sha256:01be926f15aff0a668c81212ea8c4308449a9df6c2bc6e0a4a234a5407d1bfe3'}
+  - {seq: 0, role: markers, filename: assets/KR3eg031_000.markers.yaml, hash: 'sha256:cac78c83ffe966be3453bbf2ba728e125ab8302a0925ba6bbae7feb84dbebdcb'}
   - {seq: 1, role: markers, filename: assets/KR3eg031_001.markers.yaml, hash: 'sha256:588689a62e7092fdd8bc33da134a79c1ae4ddd3c93cfd9dee9c079e0dec3a154'}
   - {seq: 3, role: markers, filename: assets/KR3eg031_003.markers.yaml, hash: 'sha256:8f9fc26de0f03d1446e1d75bb50a3969ca36b3d16c0a0a9a6f08ff8ddf02915f'}
 table_of_contents:
@@ -29,7 +29,7 @@ table_of_contents:
     seq: 0
     marker_id: KR3eg031_jc_000-d2.h1s1
     span:
-    - front
+    - body
     - 0
     - 482
   label: 序
@@ -39,7 +39,7 @@ table_of_contents:
     seq: 0
     marker_id: KR3eg031_jc_000-d3.h1s1
     span:
-    - front
+    - body
     - 482
     - 1258
   label: 序
@@ -49,7 +49,7 @@ table_of_contents:
     seq: 0
     marker_id: KR3eg031_jc_000-d4.h1s1
     span:
-    - front
+    - body
     - 1258
     - 1767
   label: 序
@@ -59,7 +59,7 @@ table_of_contents:
     seq: 0
     marker_id: KR3eg031_jc_000-d5.h1s1
     span:
-    - front
+    - body
     - 1767
     - 2320
   label: 序
@@ -69,7 +69,7 @@ table_of_contents:
     seq: 0
     marker_id: KR3eg031_jc_000-d6.h1s1
     span:
-    - front
+    - body
     - 2320
     - 2877
   label: 自序
@@ -1235,7 +1235,7 @@ table_of_contents:
   label: 附一半身不遂治驗
   type: section
   level: 3
-hash: sha256:6b7306203f08d9c9c6d169313795697856f1ba594a80aaf15d21c3f9c3fb98a3
+hash: sha256:0bda39b9dcdb3d5fcae40ed9774ac2db0f5b8065638efaf490e9de3ebd607140
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20

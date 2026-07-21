@@ -17,11 +17,11 @@ metadata:
     short: jc
 assets:
   parts:
-  - {seq: 0, filename: KR3eg031_000-jc.yaml, hash: 'sha256:20797fc1f06c29f434030b001347f968433c89c46e7b3ad6bfecc1c05466d46b'}
+  - {seq: 0, filename: KR3eg031_000-jc.yaml, hash: 'sha256:ee2078961a1824d9a037eaea56d99f90451ff2985487c12798d9a9eb8b0e8a1e'}
   - {seq: 1, filename: KR3eg031_001-jc.yaml, hash: 'sha256:5fdb56b29af70e4dc580672de33f27aa7dbd0f3993a69622d6f597534e48a331'}
   - {seq: 3, filename: KR3eg031_003-jc.yaml, hash: 'sha256:b49b75aed66348485e60a25abfacca0fad2e7eb5095981a3e2a00e87617a4417'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3eg031_000-jc.markers.yaml, hash: 'sha256:f776f8b1de8f6bd16b4d6c0e9adb4ebaddd7e4bd31590d1844cd8e8d4f48c9a7'}
+  - {seq: 0, role: markers, filename: assets/KR3eg031_000-jc.markers.yaml, hash: 'sha256:283d892f3af723db2d3fb8c57e5860ce5ec77429c225b266f480b15b4751e93d'}
   - {seq: 1, role: markers, filename: assets/KR3eg031_001-jc.markers.yaml, hash: 'sha256:13100331e84c5154f24e79062191e0a0181bcf805b47422929bc55f81ae071f7'}
   - {seq: 3, role: markers, filename: assets/KR3eg031_003-jc.markers.yaml, hash: 'sha256:10c3cf0b16b718d72b2f0e7c6f389e873e6426ac565595115e41800472c535be'}
 table_of_contents:
@@ -29,7 +29,7 @@ table_of_contents:
     seq: 0
     marker_id: KR3eg031_jc_000-d2.h1s1
     span:
-    - front
+    - body
     - 0
     - 482
   label: 序
@@ -39,7 +39,7 @@ table_of_contents:
     seq: 0
     marker_id: KR3eg031_jc_000-d3.h1s1
     span:
-    - front
+    - body
     - 482
     - 1258
   label: 序
@@ -49,7 +49,7 @@ table_of_contents:
     seq: 0
     marker_id: KR3eg031_jc_000-d4.h1s1
     span:
-    - front
+    - body
     - 1258
     - 1767
   label: 序
@@ -59,7 +59,7 @@ table_of_contents:
     seq: 0
     marker_id: KR3eg031_jc_000-d5.h1s1
     span:
-    - front
+    - body
     - 1767
     - 2320
   label: 序
@@ -69,7 +69,7 @@ table_of_contents:
     seq: 0
     marker_id: KR3eg031_jc_000-d6.h1s1
     span:
-    - front
+    - body
     - 2320
     - 2877
   label: 自序
@@ -1235,4 +1235,4 @@ table_of_contents:
   label: 附一半身不遂治驗
   type: section
   level: 3
-hash: sha256:a5f9ed392cb3cfbcd01e535e76c2749aa1bcbccc4c1cfb947d9c4f46bb4b06a5
+hash: sha256:632b7272130a6f3c6b4746344a02237d3e9be69874582192e2f0475d81bd0665
